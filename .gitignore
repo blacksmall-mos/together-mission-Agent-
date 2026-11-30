@@ -10,6 +10,12 @@ data/last_push.json
 data/pushed_ids.json
 data/reports/
 
+# 作品演示成品（本地保留，不入库；用 portfolio/build_*.py 重新生成）
+portfolio/*.pdf
+portfolio/*.pptx
+portfolio/*.docx
+portfolio/*.zip
+
 # 系统
 .DS_Store
 Thumbs.db
