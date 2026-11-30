@@ -1,0 +1,33 @@
+{
+  "name": "idol-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "追星/演出信息聚合 Agent —— 采集·去重·打分·AI 摘要·推送·看板",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "pipeline": "node src/index.js pipeline",
+    "push": "node src/index.js push",
+    "dev": "node src/index.js all",
+    "cron": "node src/index.js cron",
+    "backfill:days": "node scripts/backfill_days.mjs",
+    "web:build": "vite build",
+    "web:dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.0"
+  }
+}

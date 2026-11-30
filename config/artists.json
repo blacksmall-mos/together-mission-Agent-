@@ -1,0 +1,31 @@
+{
+  "artists": [
+    {
+      "name": "周杰伦",
+      "aliases": ["杰伦", "周董", "Jay Chou"],
+      "enabled": true,
+      "sources": {
+        "seed_sample": true,
+        "official_rss": false,
+        "ticket_page": false
+      },
+      "rss_urls": []
+    },
+    {
+      "name": "林俊杰",
+      "aliases": ["俊杰", "JJ Lin", "JJ20"],
+      "enabled": true,
+      "sources": {
+        "seed_sample": true,
+        "official_rss": false,
+        "ticket_page": false
+      },
+      "rss_urls": []
+    }
+  ],
+  "fetch": {
+    "timeout_ms": 15000,
+    "max_items_per_source": 20,
+    "lookback_days": 7
+  }
+}

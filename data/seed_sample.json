@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "name": "演示种子样本",
+    "disclaimer": "本文件使用真实艺人姓名，但所有事件、时间、票价、行程均为虚构，仅用于 Demo 演示，不代表任何真实演出或票务信息，请勿据此购票或传播。",
+    "count": 18,
+    "artists": ["周杰伦", "林俊杰"],
+    "note": "duplicate 分组内为同一事件在多个信源出现，用于验证去重合并（共 3 组：4+2+2 条）；url 指向平台真实搜索页，非伪造帖子"
+  },
+  "items": [
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦「嘉年华」世界巡回演唱会成都站 11月15日 12:00 开票",
+      "content": "大麦网演出详情页显示：周杰伦「嘉年华」世界巡回演唱会-成都站，开票11月15日12:00，演出2027年1月10日19:30，地点成都东安湖体育公园主体育场，票价380/680/1080/1480/1880元共五档，开放约35000张，支持在线选座。",
+      "source_type": "seed_sample",
+      "source_name": "大麦演出页",
+      "url": "https://search.damai.cn/search.htm?keyword=周杰伦嘉年华成都站",
+      "day_offset": -1,
+      "time": "10:00",
+      "is_demo": true,
+      "demo_group": "g1"
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦「嘉年华」世界巡回演唱会成都站 11月15日 12:00 开票（官宣）",
+      "content": "周杰伦「嘉年华」世界巡回演唱会成都站定于2027年1月10日19:30在成都东安湖体育公园主体育场举行，11月15日12:00开票。本次为强实名制购票，每个身份证限购2张，票价380元至1880元。",
+      "source_type": "seed_sample",
+      "source_name": "官方微博",
+      "url": "https://s.weibo.com/weibo?q=周杰伦嘉年华成都站开票",
+      "day_offset": -1,
+      "time": "10:06",
+      "is_demo": true,
+      "demo_group": "g1"
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦「嘉年华」世界巡回演唱会成都站 11月15日 12:00 开票·票价公布",
+      "content": "后援会转发主办方通知：成都站2027年1月10日开演，11月15日中午12点开票，票价380/680/1080/1480/1880元，强实名限购2张。提醒提前完成实名认证与人脸核验，避免开票时卡在信息填写环节。",
+      "source_type": "seed_sample",
+      "source_name": "粉丝后援会",
+      "url": "https://s.weibo.com/weibo?q=周杰伦成都站票价",
+      "day_offset": -1,
+      "time": "10:32",
+      "is_demo": true,
+      "demo_group": "g1"
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦「嘉年华」世界巡回演唱会成都站 11月15日 12:00 开票，抢票攻略",
+      "content": "成都站来了！2027年1月10日东安湖主体育场，11月15日12:00开抢，约35000张。攻略：提前10分钟进候场页、锁定一档价位、不要两台设备同账号。上一站3分钟售罄，这次手速要快。",
+      "source_type": "seed_sample",
+      "source_name": "娱乐营销号",
+      "url": "https://s.weibo.com/weibo?q=周杰伦成都站抢票攻略",
+      "day_offset": -1,
+      "time": "11:15",
+      "is_demo": true,
+      "demo_group": "g1"
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰「JJ20」世界巡回演唱会上海站 11月10日 12:00 开票",
+      "content": "大麦网演出详情页：林俊杰「JJ20」世界巡回演唱会-上海站，开票11月10日12:00，演出11月20日19:30，地点梅赛德斯-奔驰文化中心，票价内场1980元、看台1280/880/580/380元，合计9000张，支持开票预约提醒。",
+      "source_type": "seed_sample",
+      "source_name": "大麦演出页",
+      "url": "https://search.damai.cn/search.htm?keyword=林俊杰JJ20上海站",
+      "day_offset": -2,
+      "time": "18:30",
+      "is_demo": true,
+      "demo_group": "g2"
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰「JJ20」世界巡回演唱会上海站 11月10日 12:00 开票（官宣）",
+      "content": "林俊杰「JJ20」世界巡回演唱会上海站定于11月20日19:30在梅赛德斯-奔驰文化中心举行，11月10日12:00开票。本次采用强实名制，需人脸核验入场，票价380元至1980元，合计9000张。",
+      "source_type": "seed_sample",
+      "source_name": "官方微博",
+      "url": "https://s.weibo.com/weibo?q=林俊杰JJ20上海站开票",
+      "day_offset": -2,
+      "time": "19:10",
+      "is_demo": true,
+      "demo_group": "g2"
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰新专辑《未完待续》官宣定档 12月12日发行",
+      "content": "林俊杰第16张个人专辑《未完待续》正式定档12月12日发行，共收录12首歌曲，其中8首为原创词曲。实体专辑11月25日开启预售，首批限量签名版3000张。制作方表示已完成全部混音。",
+      "source_type": "seed_sample",
+      "source_name": "工作室公告",
+      "url": "https://s.weibo.com/weibo?q=林俊杰新专辑定档",
+      "day_offset": -1,
+      "time": "09:00",
+      "is_demo": true,
+      "demo_group": "g3"
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰新专辑《未完待续》官宣定档12月12日发行",
+      "content": "《未完待续》定档12月12日，收录12首，其中8首原创，实体专辑11月25日预售。先行曲预告片播放量已破2000万，讨论集中在编曲与制作班底。",
+      "source_type": "seed_sample",
+      "source_name": "娱乐媒体",
+      "url": "https://s.weibo.com/weibo?q=林俊杰新专辑",
+      "day_offset": -1,
+      "time": "11:20",
+      "is_demo": true,
+      "demo_group": "g3"
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦新专辑先行曲《时差》11月10日上线",
+      "content": "周杰伦新专辑先行曲《时差》将于11月10日0点在各大音乐平台上线，由他本人作曲。MV同日中午12点发布，取景于台南。工作室同步开放先行曲试听预约。",
+      "source_type": "seed_sample",
+      "source_name": "官方微博",
+      "url": "https://s.weibo.com/weibo?q=周杰伦先行曲",
+      "day_offset": -1,
+      "time": "15:00",
+      "is_demo": true
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦 × 某运动品牌 联名官宣 11月18日开售",
+      "content": "周杰伦与某运动品牌联名官宣，推出「嘉年华」限定鞋款与周边，11月18日全国门店开售，限定鞋款共3款。联名期间单笔满699元可获随机小卡一张。",
+      "source_type": "seed_sample",
+      "source_name": "官方微博",
+      "url": "https://s.weibo.com/weibo?q=周杰伦联名",
+      "day_offset": -1,
+      "time": "12:00",
+      "is_demo": true
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦11月14日飞抵成都 机场行程公布",
+      "content": "根据航班信息，周杰伦将于11月14日14:20抵达成都天府国际机场，为2027年1月10日成都站做场馆勘查与彩排。粉丝站提醒接机保持秩序，不要追逐车辆。",
+      "source_type": "seed_sample",
+      "source_name": "粉丝后援会",
+      "url": "https://s.weibo.com/weibo?q=周杰伦成都行程",
+      "day_offset": 0,
+      "time": "08:30",
+      "is_demo": true
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦超话连续7天蝉联明星超话榜第一",
+      "content": "周杰伦超话连续7天位居明星超话榜第一，单日签到人数突破120万，相关话题阅读量新增2.1亿。粉丝站发起新专辑应援活动。",
+      "source_type": "seed_sample",
+      "source_name": "微博超话",
+      "url": "https://s.weibo.com/weibo?q=周杰伦超话",
+      "day_offset": 0,
+      "time": "07:00",
+      "is_demo": true
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦工作室辟谣「停工」传闻 称将追究造谣者",
+      "content": "针对网络流传的「停工养病」说法，周杰伦工作室发布声明：相关内容纯属捏造，艺人正常工作，已委托律师取证并将追究造谣账号责任。声明未点名具体账号。",
+      "source_type": "seed_sample",
+      "source_name": "工作室公告",
+      "url": "https://s.weibo.com/weibo?q=周杰伦工作室",
+      "day_offset": 0,
+      "time": "10:10",
+      "is_demo": true
+    },
+    {
+      "artist": "周杰伦",
+      "title": "周杰伦官宣加盟跨年晚会 连续第五年压轴",
+      "content": "周杰伦官宣加盟跨年晚会，将连续第五年压轴出场，演唱4首歌曲。晚会12月31日20:00直播，彩排定于12月29日。",
+      "source_type": "seed_sample",
+      "source_name": "官方微博",
+      "url": "https://s.weibo.com/weibo?q=周杰伦跨年晚会",
+      "day_offset": -2,
+      "time": "20:00",
+      "is_demo": true
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰「JJ20」上海站加场 11月21日返场开票",
+      "content": "因首场开票秒空，主办方宣布上海站11月21日19:30加场，11月12日12:00开票，票档与首场一致，新增6000张。已购首场观众可优先抢购。",
+      "source_type": "seed_sample",
+      "source_name": "官方微博",
+      "url": "https://s.weibo.com/weibo?q=林俊杰上海站加场",
+      "day_offset": -1,
+      "time": "16:00",
+      "is_demo": true
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰抵达上海虹桥机场 今日进行舞台彩排",
+      "content": "林俊杰11月5日20:40抵达上海虹桥机场，随后前往梅赛德斯-奔驰文化中心进行舞台彩排，彩排持续至23:30。工作人员透露本次舞台为环形设计。",
+      "source_type": "seed_sample",
+      "source_name": "粉丝后援会",
+      "url": "https://s.weibo.com/weibo?q=林俊杰上海彩排",
+      "day_offset": -1,
+      "time": "21:00",
+      "is_demo": true
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰超话 话题榜第一 阅读量破3亿",
+      "content": "林俊杰相关话题#JJ20上海站#登上微博话题榜第一，阅读量3.2亿，讨论量86万。粉丝站组织开票应援，提醒关注官方开票时间。",
+      "source_type": "seed_sample",
+      "source_name": "微博超话",
+      "url": "https://s.weibo.com/weibo?q=林俊杰超话",
+      "day_offset": 0,
+      "time": "06:40",
+      "is_demo": true
+    },
+    {
+      "artist": "林俊杰",
+      "title": "林俊杰入围年度最佳男歌手 相关话题登上热搜第七",
+      "content": "某年度音乐盛典公布提名名单，林俊杰入围年度最佳男歌手与年度最佳专辑两项，相关话题登上热搜第七。颁奖礼将于12月8日举行。",
+      "source_type": "seed_sample",
+      "source_name": "娱乐媒体",
+      "url": "https://s.weibo.com/weibo?q=林俊杰年度最佳男歌手",
+      "day_offset": 0,
+      "time": "09:20",
+      "is_demo": true
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-08",
+  "updated_at": "2026-11-09T14:27:35+08:00",
+  "count": 6,
+  "high_count": 5,
+  "items": [
+    {
+      "id": "7328d00d554e",
+      "artist": "林俊杰",
+      "title": "林俊杰「JJ20」上海站加场 11月21日返场开票",
+      "category": "ticket",
+      "category_label": "开票",
+      "importance": 100,
+      "level": "high",
+      "ai_summary": "林俊杰「JJ20」上海站11月21日19:30加场，11月12日12:00开票，新增6000张，首场购票者可优先抢购。",
+      "source_name": "官方微博",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=林俊杰上海站加场",
+      "published_at": "2026-11-08T16:00:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "官方微博",
+          "url": "https://s.weibo.com/weibo?q=林俊杰上海站加场",
+          "published_at": "2026-11-08T16:00:00+08:00"
+        }
+      ],
+      "score_reason": "命中「开票、返场、加场」(标题) → 100 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "fe708f35c6aa",
+      "artist": "周杰伦",
+      "title": "周杰伦「嘉年华」世界巡回演唱会成都站 11月15日 12:00 开票",
+      "category": "ticket",
+      "category_label": "开票",
+      "importance": 100,
+      "level": "high",
+      "ai_summary": "周杰伦「嘉年华」成都站11月15日12:00开票，2027年1月10日19:30演出，票价380至1880元五档…",
+      "source_name": "大麦演出页",
+      "source_type": "seed_sample",
+      "url": "https://search.damai.cn/search.htm?keyword=周杰伦嘉年华成都站",
+      "published_at": "2026-11-08T10:00:00+08:00",
+      "merged_from": 4,
+      "merged_sources": [
+        {
+          "source_name": "大麦演出页",
+          "url": "https://search.damai.cn/search.htm?keyword=周杰伦嘉年华成都站",
+          "published_at": "2026-11-08T10:00:00+08:00"
+        },
+        {
+          "source_name": "官方微博",
+          "url": "https://s.weibo.com/weibo?q=周杰伦嘉年华成都站开票",
+          "published_at": "2026-11-08T10:06:00+08:00"
+        },
+        {
+          "source_name": "粉丝后援会",
+          "url": "https://s.weibo.com/weibo?q=周杰伦成都站票价",
+          "published_at": "2026-11-08T10:32:00+08:00"
+        },
+        {
+          "source_name": "娱乐营销号",
+          "url": "https://s.weibo.com/weibo?q=周杰伦成都站抢票攻略",
+          "published_at": "2026-11-08T11:15:00+08:00"
+        }
+      ],
+      "score_reason": "命中「开票」(标题) → 100 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "614f8f12247f",
+      "artist": "周杰伦",
+      "title": "周杰伦新专辑先行曲《时差》11月10日上线",
+      "category": "official",
+      "category_label": "官宣",
+      "importance": 80,
+      "level": "high",
+      "ai_summary": "周杰伦新专辑先行曲《时差》11月10日0点上线，本人作曲，MV同日12点发布，取景台南。",
+      "source_name": "官方微博",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=周杰伦先行曲",
+      "published_at": "2026-11-08T15:00:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "官方微博",
+          "url": "https://s.weibo.com/weibo?q=周杰伦先行曲",
+          "published_at": "2026-11-08T15:00:00+08:00"
+        }
+      ],
+      "score_reason": "命中「新专辑、先行曲、上线」(标题) → 80 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "8c2f91512bc1",
+      "artist": "周杰伦",
+      "title": "周杰伦 × 某运动品牌 联名官宣 11月18日开售",
+      "category": "official",
+      "category_label": "官宣",
+      "importance": 80,
+      "level": "high",
+      "ai_summary": "周杰伦与某运动品牌联名推出「嘉年华」限定鞋款及周边，11月18日全国门店开售，鞋款共3款。",
+      "source_name": "官方微博",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=周杰伦联名",
+      "published_at": "2026-11-08T12:00:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "官方微博",
+          "url": "https://s.weibo.com/weibo?q=周杰伦联名",
+          "published_at": "2026-11-08T12:00:00+08:00"
+        }
+      ],
+      "score_reason": "命中「官宣、联名」(标题) → 80 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "af8ca82dc3b2",
+      "artist": "林俊杰",
+      "title": "林俊杰新专辑《未完待续》官宣定档 12月12日发行",
+      "category": "official",
+      "category_label": "官宣",
+      "importance": 80,
+      "level": "high",
+      "ai_summary": "林俊杰第16张专辑《未完待续》12月12日发行，收录12首歌，实体专辑11月25日预售，签名版限量3000张。",
+      "source_name": "工作室公告",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=林俊杰新专辑定档",
+      "published_at": "2026-11-08T09:00:00+08:00",
+      "merged_from": 2,
+      "merged_sources": [
+        {
+          "source_name": "工作室公告",
+          "url": "https://s.weibo.com/weibo?q=林俊杰新专辑定档",
+          "published_at": "2026-11-08T09:00:00+08:00"
+        },
+        {
+          "source_name": "娱乐媒体",
+          "url": "https://s.weibo.com/weibo?q=林俊杰新专辑",
+          "published_at": "2026-11-08T11:20:00+08:00"
+        }
+      ],
+      "score_reason": "命中「官宣、新专辑、定档、发行」(标题) → 80 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "cebfbe5df237",
+      "artist": "林俊杰",
+      "title": "林俊杰抵达上海虹桥机场 今日进行舞台彩排",
+      "category": "schedule",
+      "category_label": "行程",
+      "importance": 60,
+      "level": "mid",
+      "ai_summary": "林俊杰11月5日20:40抵达上海虹桥机场，随后在梅赛德斯-奔驰文化中心彩排至23:30，舞台为环形设计。",
+      "source_name": "粉丝后援会",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=林俊杰上海彩排",
+      "published_at": "2026-11-08T21:00:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "粉丝后援会",
+          "url": "https://s.weibo.com/weibo?q=林俊杰上海彩排",
+          "published_at": "2026-11-08T21:00:00+08:00"
+        }
+      ],
+      "score_reason": "命中「机场、彩排」(标题) → 60 分",
+      "is_demo": true,
+      "is_new": false
+    }
+  ]
+}

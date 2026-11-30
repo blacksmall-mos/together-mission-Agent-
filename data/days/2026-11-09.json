@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-09",
+  "updated_at": "2026-11-09T14:27:35+08:00",
+  "count": 5,
+  "high_count": 0,
+  "items": [
+    {
+      "id": "d81de44f3cdd",
+      "artist": "周杰伦",
+      "title": "周杰伦11月14日飞抵成都 机场行程公布",
+      "category": "schedule",
+      "category_label": "行程",
+      "importance": 60,
+      "level": "mid",
+      "ai_summary": "周杰伦11月14日14:20抵达成都天府国际机场，为2027年1月10日成都站勘查彩排，粉丝站提醒保持秩序。",
+      "source_name": "粉丝后援会",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=周杰伦成都行程",
+      "published_at": "2026-11-09T08:30:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "粉丝后援会",
+          "url": "https://s.weibo.com/weibo?q=周杰伦成都行程",
+          "published_at": "2026-11-09T08:30:00+08:00"
+        }
+      ],
+      "score_reason": "命中「行程、机场」(标题) → 60 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "1e1375411bcc",
+      "artist": "林俊杰",
+      "title": "林俊杰入围年度最佳男歌手 相关话题登上热搜第七",
+      "category": "hot_topic",
+      "category_label": "热点",
+      "importance": 40,
+      "level": "low",
+      "ai_summary": "林俊杰入围某年度音乐盛典年度最佳男歌手与最佳专辑两项，话题登热搜第七，颁奖礼12月8日举行。",
+      "source_name": "娱乐媒体",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=林俊杰年度最佳男歌手",
+      "published_at": "2026-11-09T09:20:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "娱乐媒体",
+          "url": "https://s.weibo.com/weibo?q=林俊杰年度最佳男歌手",
+          "published_at": "2026-11-09T09:20:00+08:00"
+        }
+      ],
+      "score_reason": "命中「热搜」(标题) → 40 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "c153428e3a39",
+      "artist": "周杰伦",
+      "title": "周杰伦超话连续7天蝉联明星超话榜第一",
+      "category": "hot_topic",
+      "category_label": "热点",
+      "importance": 40,
+      "level": "low",
+      "ai_summary": "周杰伦超话连续7天居明星超话榜第一，单日签到破120万，话题阅读量新增2.1亿。",
+      "source_name": "微博超话",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=周杰伦超话",
+      "published_at": "2026-11-09T07:00:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "微博超话",
+          "url": "https://s.weibo.com/weibo?q=周杰伦超话",
+          "published_at": "2026-11-09T07:00:00+08:00"
+        }
+      ],
+      "score_reason": "命中「超话」(标题) → 40 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "9cdd5bb1ca1c",
+      "artist": "林俊杰",
+      "title": "林俊杰超话 话题榜第一 阅读量破3亿",
+      "category": "hot_topic",
+      "category_label": "热点",
+      "importance": 40,
+      "level": "low",
+      "ai_summary": "话题#JJ20上海站#登微博话题榜第一，阅读量3.2亿，讨论量86万，粉丝站组织开票应援。",
+      "source_name": "微博超话",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=林俊杰超话",
+      "published_at": "2026-11-09T06:40:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "微博超话",
+          "url": "https://s.weibo.com/weibo?q=林俊杰超话",
+          "published_at": "2026-11-09T06:40:00+08:00"
+        }
+      ],
+      "score_reason": "命中「超话、话题榜」(标题) → 40 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "c03711887a5a",
+      "artist": "周杰伦",
+      "title": "周杰伦工作室辟谣「停工」传闻 称将追究造谣者",
+      "category": "other",
+      "category_label": "其他",
+      "importance": 30,
+      "level": "low",
+      "ai_summary": "周杰伦工作室声明「停工养病」传闻纯属捏造，艺人正常工作，已委托律师取证并追究造谣账号责任。",
+      "source_name": "工作室公告",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=周杰伦工作室",
+      "published_at": "2026-11-09T10:10:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "工作室公告",
+          "url": "https://s.weibo.com/weibo?q=周杰伦工作室",
+          "published_at": "2026-11-09T10:10:00+08:00"
+        }
+      ],
+      "score_reason": "未命中关键词，归为其他 → 30 分",
+      "is_demo": true,
+      "is_new": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-07",
+  "updated_at": "2026-11-09T14:27:35+08:00",
+  "count": 2,
+  "high_count": 2,
+  "items": [
+    {
+      "id": "7302cfe38c44",
+      "artist": "林俊杰",
+      "title": "林俊杰「JJ20」世界巡回演唱会上海站 11月10日 12:00 开票",
+      "category": "ticket",
+      "category_label": "开票",
+      "importance": 100,
+      "level": "high",
+      "ai_summary": "林俊杰「JJ20」上海站11月10日12:00开票，11月20日19:30在梅赛德斯-奔驰文化中心演出…",
+      "source_name": "大麦演出页",
+      "source_type": "seed_sample",
+      "url": "https://search.damai.cn/search.htm?keyword=林俊杰JJ20上海站",
+      "published_at": "2026-11-07T18:30:00+08:00",
+      "merged_from": 2,
+      "merged_sources": [
+        {
+          "source_name": "大麦演出页",
+          "url": "https://search.damai.cn/search.htm?keyword=林俊杰JJ20上海站",
+          "published_at": "2026-11-07T18:30:00+08:00"
+        },
+        {
+          "source_name": "官方微博",
+          "url": "https://s.weibo.com/weibo?q=林俊杰JJ20上海站开票",
+          "published_at": "2026-11-07T19:10:00+08:00"
+        }
+      ],
+      "score_reason": "命中「开票」(标题) → 100 分",
+      "is_demo": true,
+      "is_new": false
+    },
+    {
+      "id": "20678cb463c1",
+      "artist": "周杰伦",
+      "title": "周杰伦官宣加盟跨年晚会 连续第五年压轴",
+      "category": "official",
+      "category_label": "官宣",
+      "importance": 80,
+      "level": "high",
+      "ai_summary": "周杰伦加盟跨年晚会，连续第五年压轴，演唱4首歌，晚会12月31日20:00直播，12月29日彩排。",
+      "source_name": "官方微博",
+      "source_type": "seed_sample",
+      "url": "https://s.weibo.com/weibo?q=周杰伦跨年晚会",
+      "published_at": "2026-11-07T20:00:00+08:00",
+      "merged_from": 1,
+      "merged_sources": [
+        {
+          "source_name": "官方微博",
+          "url": "https://s.weibo.com/weibo?q=周杰伦跨年晚会",
+          "published_at": "2026-11-07T20:00:00+08:00"
+        }
+      ],
+      "score_reason": "命中「官宣」(标题) → 80 分",
+      "is_demo": true,
+      "is_new": false
+    }
+  ]
+}

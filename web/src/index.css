@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+
+  /* 画布与墨色：暖白底 + 近黑的顶栏，比纯 slate 更有纸感 */
+  --color-canvas: #f7f7f5;
+  --color-ink: #0b1220;
+
+  /* 三层阴影：静置 / 悬停 / 强调按钮 */
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 30px -24px rgba(15, 23, 42, 0.45);
+  --shadow-lift: 0 2px 4px rgba(15, 23, 42, 0.05), 0 18px 40px -28px rgba(15, 23, 42, 0.55);
+  --shadow-glow: 0 10px 30px -12px rgba(99, 102, 241, 0.6);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+  color: #0f172a;
+}
+
+::selection {
+  background: #c7d2fe;
+  color: #1e1b4b;
+}
+
+/* 键盘可见性：鼠标点击不出现焦点环，Tab 导航时清晰可见 */
+:where(a, button, [role="button"]):focus-visible {
+  outline: 2px solid rgb(99 102 241 / 0.55);
+  outline-offset: 2px;
+}
+
+/* 横向滚动的 chip 行隐藏滚动条 */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* 可横向滚动区域的右缘渐隐，提示「后面还有」 */
+@utility edge-fade {
+  mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
+}
+
+/* 加载骨架：横向流光，比整体呼吸更轻 */
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+.skeleton {
+  background-image: linear-gradient(90deg, #eceef1 25%, #f7f8fa 37%, #eceef1 63%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s ease-in-out infinite;
+}
+
+/* 加载圈 */
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+.spin {
+  animation: spin-slow 0.9s linear infinite;
+}
+
+/* 进入动效：卡片逐条浮现 */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.rise {
+  animation: rise 0.34s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+/* toast 从下方浮起 */
+@keyframes toast-in {
+  from { opacity: 0; transform: translate(-50%, 8px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+.toast-in {
+  animation: toast-in 0.24s ease-out both;
+}
+
+/* 浮层（日期选择器）从触发点展开：只有位移和缩放，不能带 translate(-50%)，否则会偏出触发点 */
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(-3px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.pop-in {
+  animation: pop-in 0.16s ease-out both;
+  transform-origin: top right;
+}
+
+.pop-in-up {
+  animation: pop-in 0.16s ease-out both;
+  transform-origin: bottom right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise,
+  .skeleton,
+  .toast-in,
+  .pop-in,
+  .pop-in-up {
+    animation: none !important;
+  }
+
+  .spin {
+    animation-duration: 2.4s;
+  }
+}

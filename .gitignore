@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+
+# 运行产物（保留种子样本）
+data/raw_items.json
+data/daily_report.json
+data/run_log.json
+data/last_push.json
+data/pushed_ids.json
+data/reports/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log
